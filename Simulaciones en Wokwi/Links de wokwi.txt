@@ -1,0 +1,13 @@
+Links de simulaciones en wokwi
+
+Prueba de broker HiveMQ para transmisión de datos referenciales: https://wokwi.com/projects/436716241411212289
+
+Prueba de conexión I2C para pantalla OLED: https://wokwi.com/projects/436421185134706689
+
+Prueba de recepción, conversión y visualización de datos local: https://wokwi.com/projects/436421215395566593
+
+Prueba de comunicación UART y transmisión de datos: Usar software de comunicación serial virtual (free virtual serial port tool) 
+- Rx: https://wokwi.com/projects/437602836433468417
+- Tx: https://wokwi.com/projects/437602760530189313
+
+Prueba con SPI: https://wokwi.com/projects/436422972427509761
